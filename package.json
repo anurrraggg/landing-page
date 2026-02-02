@@ -1,0 +1,11 @@
+{
+  "name": "landing-page-root",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "npm --prefix landing_page run dev",
+    "build": "npm --prefix landing_page run build",
+    "preview": "npm --prefix landing_page run preview",
+    "lint": "npm --prefix landing_page run lint"
+  }
+}
